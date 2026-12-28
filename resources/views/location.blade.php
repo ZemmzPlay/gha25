@@ -15,7 +15,7 @@
       <!-- Hero Section -->
       <div class="location-hero animate-fade-in">
         <h1 class="main-title">Location of the Meeting</h1>
-        <h2 class="second-title">The Regency Hotel</h2>
+        <h2 class="second-title">KOC Ahmed Al Jaber Oil & Gas Exhibition</h2>
       </div>
 
       <!-- Location Info Cards -->
@@ -28,21 +28,21 @@
           <p>KOC Ahmed Al Jaber Oil & Gas Exhibition <br>Ahmadi, Kuwait</p>
         </div>
 
-        <div class="info-card">
+        {{-- <div class="info-card">
           <div class="info-card-icon">
             <i class="fa-solid fa-phone"></i>
           </div>
           <h4>Contact</h4>
           <p>+965 2225 5555</p>
-        </div>
+        </div> --}}
 
-        <div class="info-card">
+        {{-- <div class="info-card">
           <div class="info-card-icon">
             <i class="fa-solid fa-clock"></i>
           </div>
           <h4>Check-in</h4>
           <p>Available 24/7</p>
-        </div>
+        </div> --}}
       </div>
 
       <div class="note">
