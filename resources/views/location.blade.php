@@ -25,7 +25,7 @@
             <i class="fa-solid fa-map-marker-alt"></i>
           </div>
           <h4>Address</h4>
-          <p>The Regency Hotel, Kuwait City, Kuwait</p>
+          <p>KOC Ahmed Al Jaber Oil & Gas Exhibition <br>Ahmadi, Kuwait</p>
         </div>
 
         <div class="info-card">
@@ -61,7 +61,7 @@
           <div class="map">
             <i class="fa-solid fa-spinner fa-spin fa-4x"></i>
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3478.831461473419!2d48.0889497!3d29.316619099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcf75fd1fddcdcd%3A0xa103f04ef540450f!2sThe%20Regency%20Hotel!5e0!3m2!1sen!2slb!4v1753868527682!5m2!1sen!2slb"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1577.4806026493522!2d48.0757102!3d29.0954761!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcfa7f734a6f1c1%3A0x533e74f7890ca42c!2sKOC%20Ahmed%20Al%20Jaber%20Oil%20%26%20Gas%20Exhibition!5e1!3m2!1sen!2slb!4v1797246245118!5m2!1sen!2slb"
               class="map-embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
             </iframe>
           </div>
