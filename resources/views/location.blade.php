@@ -67,11 +67,11 @@
           </div>
         </div>
         <div class="map-actions">
-          <a href="https://maps.app.goo.gl/tikBeRtdgMyau32U8" class="btn-direction" target="_blank">
+          {{-- <a href="https://maps.app.goo.gl/TMyy5wkPL2ZvB1Qh6" class="btn-direction" target="_blank">
             <i class="fa-solid fa-directions"></i>
             Get Directions
-          </a>
-          <a href="https://www.google.com/maps/search/The+Regency+Hotel+Kuwait" class="btn-secondary" target="_blank">
+          </a> --}}
+          <a href="https://maps.app.goo.gl/TMyy5wkPL2ZvB1Qh6" class="btn-secondary" target="_blank">
             <i class="fa-solid fa-external-link-alt"></i>
             View on Google Maps
           </a>
